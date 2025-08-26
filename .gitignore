@@ -1,0 +1,50 @@
+order-master-suite/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Distribution / packaging
+.Python
+build/
+dist/
+develop-eggs/
+.eggs/
+*.egg
+
+# Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.bak
+
+# Database files
+# *.sqlite3
+# *.db
+
+# Jupyter Notebook files
+.ipynb_checkpoints/
+
+# Configuration files
+# Sensitive information should be handled with care and not committed directly.
+# For example, if you have a local settings file with sensitive data:
+# local_settings.py
